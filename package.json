@@ -1,0 +1,1 @@
+{ "name": "fractalis", "version": "1.0.0", "description": "Mandelbrot and Julia set explorer: smooth escape-time colouring, zoom that keeps the point under the cursor fixed, three palettes.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8808" }, "license": "MIT" }

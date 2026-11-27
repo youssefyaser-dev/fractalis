@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fractalis</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inconsolata:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">FRACTALIS</div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><div class="stage"><canvas id="cv" width="720" height="460"></canvas><div id="stat" class="stat"></div></div>
+<aside><div class="card"><h2>Set</h2><div class="seg"><button id="m" class="on">Mandelbrot</button><button id="j">Julia</button></div><select id="jc" hidden></select></div>
+<div class="card"><h2>Colours</h2><select id="pal"><option>ember</option><option>glacier</option><option>orchid</option></select><label>Detail <output id="it"></output><input id="max" type="range" min="50" max="600" value="250"></label></div>
+<div class="card"><h2>View</h2><div class="seg"><button id="out">Zoom out</button><button id="reset">Reset</button></div><p class="note">Click to zoom in on a point. Scroll to zoom either way.</p></div></aside></main>
+<script type="module" src="app.js"></script></body></html>
